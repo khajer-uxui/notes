@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: github.com/khajer-uxui/notes.git
+  baseUrl: github.com/khajer-uxui/notes
   ignorePatterns:
     - private
     - templates
