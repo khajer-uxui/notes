@@ -1,0 +1,2 @@
+- [Preview Quartz Locally](file:///C:/Users/kathe/quartz/preview-quartz.bat)
+- [Publish Quartz to GitHub](file:///C:/Users/kathe/quartz/sync-notes.bat)
