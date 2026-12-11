@@ -1,2 +1,7 @@
 # to synch
 npx quartz sync
+
+# local server view
+npx quartz build --serve
+
+http://localhost:8080

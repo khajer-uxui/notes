@@ -1,0 +1,1 @@
+Hear my vow, o sphinx of black quartz!
