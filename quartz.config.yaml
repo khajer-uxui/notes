@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Katherine's Notes # (or whatever title you prefer over "Quartz 5")
+  pageTitle: Katherine Hajer sample articles # (or whatever title you prefer over "Quartz 5")
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
