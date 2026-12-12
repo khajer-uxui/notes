@@ -1,3 +1,35 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+@use "./base.scss";
+
+:root {
+  --kmh-aqua-vibrant: #00b4c5;
+  --kmh-aqua-rgb: 0, 180, 197;
+}
+
+article h1,
+.article-title {
+  letter-spacing: -0.02em;
+  border-bottom: 2px solid var(--kmh-aqua-vibrant);
+  padding-bottom: 0.25em;
+}
+
+article a {
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+a.internal.tag-link {
+  background-color: rgba(var(--kmh-aqua-rgb), 0.12);
+  color: var(--secondary);
+  border: 1px solid rgba(var(--kmh-aqua-rgb), 0.28);
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.callout {
+  border-left: 3px solid var(--kmh-aqua-vibrant);
+  border-radius: 6px;
+}

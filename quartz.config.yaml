@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Katherine's Notes # (or whatever title you prefer over "Quartz 5")
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -16,31 +16,32 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
+      header: Ubuntu
+      body: Ubuntu
+      code: Ubuntu Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#faf9f6"
+        lightgray: "#dcd9d0"
+        gray: "#8a949c"
+        darkgray: "#1e2326"
+        dark: "#141719"
+        secondary: "#008896"
+        tertiary: "#00b4c5"
+        highlight: rgba(0, 180, 197, 0.14)
+        textHighlight: rgba(0, 180, 197, 0.25)
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
-  links:
+        light: "#141719"
+        lightgray: "#2b3136"
+        gray: "#66717a"
+        darkgray: "#eaecef"
+        dark: "#ffffff"
+        secondary: "#22d3e3"
+        tertiary: "#4de0ed"
+        highlight: rgba(34, 211, 227, 0.14)
+        textHighlight: rgba(34, 211, 227, 0.25)
+        
+    links:
     markdownLinkResolution: shortest
   contentIndex:
     enableSiteMap: true
@@ -107,7 +108,7 @@ plugins:
     enabled: false
     order: 92
   - source: "@quartz-themes/core"
-    enabled: true
+    enabled: false
     options:
       theme: default
       mode: both
