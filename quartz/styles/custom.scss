@@ -5,10 +5,38 @@
 @use "./base.scss";
 
 :root {
+  /* Brand Tokens (Decorative Accents) */
   --kmh-aqua-vibrant: #00b4c5;
   --kmh-aqua-rgb: 0, 180, 197;
+
+  /* Light Mode Palette (WCAG AA >= 4.5:1) */
+  --light: #faf9f6;
+  --lightgray: #f1efea;
+  --gray: #6c767e;
+  --darkgray: #5c666e;
+  --dark: #1e2326;
+  --secondary: #007682;
+  --tertiary: #006570;
+  --highlight: rgba(0, 180, 197, 0.14);
+  --textHighlight: rgba(0, 180, 197, 0.22);
 }
 
+:root[saved-theme="dark"] {
+  /* Dark Mode Palette (WCAG AA >= 4.5:1) */
+  --light: #141719;
+  --lightgray: #1c2023;
+  --gray: #7c8791;
+  --darkgray: #949fa8;
+  --dark: #eaecef;
+  --secondary: #22d3e3;
+  --tertiary: #4de0ed;
+  --highlight: rgba(34, 211, 227, 0.16);
+  --textHighlight: rgba(34, 211, 227, 0.24);
+}
+
+/* --------------------------------------------------------------------------
+   Editorial Refinements (Headings, Links, Tags, Callouts, Focus)
+   -------------------------------------------------------------------------- */
 article h1,
 .article-title {
   letter-spacing: -0.02em;
@@ -22,7 +50,7 @@ article a {
 }
 
 a.internal.tag-link {
-  background-color: rgba(var(--kmh-aqua-rgb), 0.12);
+  background-color: rgba(var(--kmh-aqua-rgb), 0.10);
   color: var(--secondary);
   border: 1px solid rgba(var(--kmh-aqua-rgb), 0.28);
   border-radius: 4px;
@@ -32,4 +60,9 @@ a.internal.tag-link {
 .callout {
   border-left: 3px solid var(--kmh-aqua-vibrant);
   border-radius: 6px;
+}
+
+:is(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 2px;
 }
