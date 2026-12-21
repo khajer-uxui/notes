@@ -153,7 +153,7 @@ plugins:
       position: left
       priority: 50
     options : 
-      title: "Articls"
+      title: "Articles"
   - source: "@quartz-community/graph"
     enabled: false
     layout:
