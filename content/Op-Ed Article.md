@@ -1,12 +1,6 @@
 ---
 title: Save money and the environment by wearing better clothes
-tags:
-  - article
-  - copyright
-  - op-ed
 ---
-# Save money and the environment by wearing better clothes
-
 ## Good-quality, well-fitting items look better and last longer, saving replacement costs and reducing landfill.
 
 Toronto is running out of landfill space again. The city’s [Green Lane Landfill](https://www.cbc.ca/news/canada/toronto/toronto-green-lane-landfill-1.7638936) could be full in ten years or less, and a new location is proving difficult to find. Maintaining landfill for Toronto is not just challenging, but expensive, with [homeowner fees](https://www.toronto.ca/services-payments/recycling-organics-garbage/houses/garbage-bin-sizes-fees/) ranging from $317.85 to $607.86 per year, depending on bin size.
